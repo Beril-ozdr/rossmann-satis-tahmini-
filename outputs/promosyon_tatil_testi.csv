@@ -1,0 +1,4 @@
+﻿Etki,Magaza,Ort_Fark_%,GA95_alt,GA95_ust,p_ttest,p_wilcoxon
+Promosyon (hafta içi),1115,39.9,39.2,40.7,0.0,5.880079034080735e-184
+Okul tatili (hafta içi),1115,0.6,0.3,0.9,0.002943252479903444,0.004197487941929511
+Resmî tatilde açık olma,156,-7.6,-12.9,-2.3,0.01561139860961255,0.8029874196104263
